@@ -1,6 +1,6 @@
 Welcome to the SocialMedic wiki!
 
-# Tela do Projeto (Baixa fidelidade) SocialMedic App
+# Telas do Projeto (Baixa fidelidade) SocialMedic App
 
 
 ***

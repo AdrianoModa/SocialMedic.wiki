@@ -9,3 +9,5 @@ Welcome to the SocialMedic wiki!
 Links das Telas:
 Imagens: https://sites.google.com/site/clickesites/SocialMedic.jpg?attredirects=0
 PDF: https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnxjbGlja2VzaXRlc3xneDozZTBhMjZhYTBhMjgyNTAx
+
+![Telas SocialMedic](https://sites.google.com/site/clickesites/SocialMedic.jpg?attredirects=0)
